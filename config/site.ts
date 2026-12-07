@@ -6,8 +6,8 @@ export const siteConfig = {
     "Doxo Collective helps growing companies keep accurate books, plan taxes with intention, and get practical CFO guidance—without hiring a full in-house finance team.",
   /** Canonical origin — always non-www HTTPS, no trailing slash. */
   url: "https://doxocollective.com",
-  phone: "(555) 014-2800", // PLACEHOLDER
-  phoneHref: "tel:+15550142800",
+  phone: "(386) 296-7154",
+  phoneHref: "tel:+13862967154",
   email: "info@doxocollective.com", // PLACEHOLDER
   address: {
     line1: "1840 Trade Center Drive, Suite 210", // PLACEHOLDER
